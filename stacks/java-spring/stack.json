@@ -1,0 +1,12 @@
+{
+  "id": "java-spring",
+  "name": "Java Spring",
+  "skills": ["code-design-api-contract"],
+  "detect": ["pom.xml", "build.gradle", "build.gradle.kts"],
+  "commands": {
+    "install": "./mvnw -q -DskipTests dependency:resolve",
+    "test": "./mvnw test",
+    "build": "./mvnw -q -DskipTests package"
+  },
+  "notes": "Prefer the repo wrapper. If the project uses Gradle, replace commands with ./gradlew test and ./gradlew build."
+}

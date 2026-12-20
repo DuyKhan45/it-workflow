@@ -1,0 +1,14 @@
+{
+  "stacks": ["react-ts"],
+  "commands": {
+    "install": "npm install",
+    "test": "npm test",
+    "build": "npm run build",
+    "lint": "npm run lint"
+  },
+  "verify": {
+    "preferRepoTests": true,
+    "uiCheck": "browser",
+    "appUrl": "http://localhost:5173"
+  }
+}

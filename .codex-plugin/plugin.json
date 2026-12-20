@@ -1,0 +1,7 @@
+{
+  "name": "it-workflow",
+  "version": "0.1.0",
+  "description": "Gated BA, Code, Test, and Ship workflow for Codex. Spec before code, review against the spec, then create a pull request.",
+  "license": "MIT",
+  "skills": "./skills/"
+}

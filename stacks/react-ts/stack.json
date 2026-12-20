@@ -1,0 +1,13 @@
+{
+  "id": "react-ts",
+  "name": "React TypeScript",
+  "skills": ["code-implement-ui"],
+  "detect": ["package.json", "tsconfig.json"],
+  "commands": {
+    "install": "npm install",
+    "test": "npm test",
+    "build": "npm run build",
+    "lint": "npm run lint"
+  },
+  "notes": "Use the scripts that actually exist in package.json. Do not install Playwright from this stack; browser evidence belongs to the optional playwright package."
+}

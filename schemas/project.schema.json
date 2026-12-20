@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/it-workflow/project.schema.json",
+  "title": "IT Workflow project adapter",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "purpose", "stacks", "packages", "commands", "verify", "git", "boundaries"],
+  "properties": {
+    "name": { "type": "string" },
+    "purpose": { "type": "string" },
+    "stacks": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["java-spring", "react-ts"] }
+    },
+    "packages": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["playwright"] }
+    },
+    "commands": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["install", "test", "build"],
+      "properties": {
+        "install": { "type": "string" },
+        "test": { "type": "string" },
+        "build": { "type": "string" },
+        "lint": { "type": "string" }
+      }
+    },
+    "verify": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["preferRepoTests", "uiCheck", "appUrl"],
+      "properties": {
+        "preferRepoTests": { "type": "boolean" },
+        "uiCheck": { "type": "string", "enum": ["browser", "none"] },
+        "appUrl": { "type": "string" }
+      }
+    },
+    "git": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["remote", "integrationBranch", "productionBranch", "prBase"],
+      "properties": {
+        "remote": { "type": "string" },
+        "integrationBranch": { "type": "string" },
+        "productionBranch": { "type": "string" },
+        "prBase": { "type": "string" }
+      }
+    },
+    "boundaries": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["always", "askFirst", "never"],
+      "properties": {
+        "always": { "type": "array", "items": { "type": "string" } },
+        "askFirst": { "type": "array", "items": { "type": "string" } },
+        "never": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

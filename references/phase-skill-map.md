@@ -1,0 +1,19 @@
+# Phase skill map
+
+IT Workflow keeps a four-phase gate. Practices below are adapted from senior engineering workflows, including [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills). They support a phase. They do not replace its gate.
+
+| Phase | Core skill | Practices folded in |
+|---|---|---|
+| Router | `using-it-workflow` | Discover the phase, surface assumptions, stop on confusion, keep scope tight |
+| BA | `ba-requirements-analysis` | Interview blocking questions, spec before code, task breakdown, human approval |
+| Code | `code-incremental-implementation` | Thin slices, failing test first, repo-native commands, no silent scope growth |
+| Test | `test-review-against-spec` | Trace each acceptance criterion to evidence, five-axis review, unverified is not Pass |
+| Ship | `ship-create-pr` | PR from the approved spec and Pass review; no production deploy in this phase |
+
+Optional:
+
+| When | Skill |
+|---|---|
+| Java/Spring stack installed and an API contract is in scope | `code-design-api-contract` |
+| React/TypeScript stack installed and UI is in scope | `code-implement-ui` |
+| Playwright package installed and a browser flow needs evidence | `test-collect-browser-evidence` |

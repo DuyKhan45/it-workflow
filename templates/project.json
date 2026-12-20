@@ -1,0 +1,41 @@
+{
+  "name": "",
+  "purpose": "",
+  "stacks": [],
+  "packages": [],
+  "commands": {
+    "install": "",
+    "test": "",
+    "build": "",
+    "lint": ""
+  },
+  "verify": {
+    "preferRepoTests": true,
+    "uiCheck": "browser",
+    "appUrl": "http://localhost:3000"
+  },
+  "git": {
+    "remote": "origin",
+    "integrationBranch": "main",
+    "productionBranch": "main",
+    "prBase": "main"
+  },
+  "boundaries": {
+    "always": [
+      "Keep scope to BUSINESS.md",
+      "Verify before reporting done"
+    ],
+    "askFirst": [
+      "migrations",
+      "CI/CD",
+      "auth",
+      "new dependencies",
+      "public API changes"
+    ],
+    "never": [
+      "commit secrets",
+      "edit vendor directories",
+      "skip failing tests to get a green result"
+    ]
+  }
+}

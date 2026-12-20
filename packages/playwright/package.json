@@ -1,0 +1,8 @@
+{
+  "id": "playwright",
+  "name": "Playwright browser evidence",
+  "optional": true,
+  "core": false,
+  "skills": ["test-collect-browser-evidence"],
+  "description": "Optional package for collecting browser evidence during Test or Code verify. Not part of the core workflow."
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "it-workflow",
+  "version": "0.1.0",
+  "description": "Gated BA, Code, Test, and Ship workflow for AI coding agents. Spec before code, review against the spec, then create a pull request.",
+  "author": {
+    "name": "IT Workflow contributors"
+  },
+  "license": "MIT",
+  "keywords": ["workflow", "ba", "code", "test", "ship", "skills"]
+}

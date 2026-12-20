@@ -1,0 +1,8 @@
+{
+  "stacks": ["java-spring"],
+  "commands": {
+    "install": "./mvnw -q -DskipTests dependency:resolve",
+    "test": "./mvnw test",
+    "build": "./mvnw -q -DskipTests package"
+  }
+}

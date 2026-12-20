@@ -1,0 +1,9 @@
+{
+  "name": "it-workflow",
+  "version": "0.1.0",
+  "description": "Gated BA, Code, Test, and Ship workflow for Cursor. Spec before code, review against the spec, then create a pull request.",
+  "license": "MIT",
+  "skills": "./skills/",
+  "rules": "./adapters/cursor/rules/",
+  "mcpServers": "./mcp.json"
+}
