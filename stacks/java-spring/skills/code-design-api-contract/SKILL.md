@@ -19,7 +19,7 @@ Do not use this skill during BA, Test, or Ship except to read an existing contra
 ## Process
 
 1. Confirm Code is allowed: approved `BUSINESS.md` and a user request to implement.
-2. Discover the repo's build tool. Prefer `./mvnw` or `./gradlew` over global tools.
+2. Discover the repo's build tool. Prefer `./mvnw` or `./gradlew` over global tools. Follow the coding standards.
 3. Write or update the request/response types and error shape first.
 4. Validate at the HTTP boundary. Keep internal service code free of repeated request parsing.
 5. Keep list endpoints paginated when the spec exposes a collection.

@@ -16,6 +16,12 @@ IT Workflow is a gated pack. The items below were used as sources. Adapted text 
 - Used for: skill anatomy (`Overview`, `When to Use`, process, rationalizations, red flags, verification), interview blocking questions, spec before code, task breakdown, incremental slices, failing test first, five-axis review, git/PR hygiene
 - Not copied as a 26-skill catalog. Practices were folded into this pack's phase skills.
 
+## Coding standards
+
+- Source: SOLID principles as named by Robert C. Martin in *Design Principles and Design Patterns* and later *Clean Architecture* writing
+- Used for: single responsibility, open/closed, Liskov substitution, interface segregation, and dependency inversion in `rules/coding-standards.md`
+- Not copied as a book summary. The pack states short, checkable coding rules for agents.
+
 ## Formats
 
 - Agent Skills `SKILL.md` format: [https://agentskills.io/specification](https://agentskills.io/specification)

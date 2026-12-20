@@ -1,20 +1,20 @@
 ---
 name: ba-requirements-analysis
-description: Writes business requirements and a task plan before any product code. Use when the user asks for BA, requirements, a business spec, acceptance criteria, or when a feature or change has no approved BUSINESS.md yet.
+description: Writes business features and acceptance criteria before any product code. Use when the user asks for BA, requirements, a business spec, features, acceptance criteria, or when a feature or change has no approved BUSINESS.md yet.
 ---
 
 # BA — requirements analysis
 
 ## Overview
 
-BA produces the business contract for one job. This phase writes documents. It does not change product code.
+BA produces the business contract for one job: who needs what, which features to build, and how success is checked. This phase writes `BUSINESS.md`. It does not write the implementation plan, choose architecture, or change product code.
 
 ## When to Use
 
 - New work, unclear requirements, or no approved `BUSINESS.md`
-- The user asks for BA, requirements, a spec, or acceptance criteria
+- The user asks for BA, requirements, features, a spec, or acceptance criteria
 
-Do not use this skill to implement, review, or open a PR.
+Do not use this skill to plan implementation, implement, review, or open a PR.
 
 ## Process
 
@@ -22,11 +22,11 @@ Do not use this skill to implement, review, or open a PR.
 2. Read the repo enough to describe current behavior accurately. Read `.workflow/project.json`.
 3. If the ask is missing who, why, success, or a binding constraint, interview. Ask one blocking question at a time and attach your best guess. Do not silently invent important business requirements.
 4. Copy `templates/work/BUSINESS.md` to `.workflow/work/<slug>/BUSINESS.md`.
-5. Fill every required section: objective, actors, current behavior, new behavior, testable acceptance criteria, out of scope, boundaries, assumptions, open questions.
-6. Reframe vague asks into checkable success criteria. "Make it faster" needs a measurable target.
-7. Copy `templates/work/PLAN.md` and `templates/work/TODO.md`. Break the spec into small tasks with acceptance, verify steps, and likely files. Order by dependency. Prefer vertical slices.
-8. Leave `Status: draft`. Summarize the spec and open questions.
-9. **Stop.** Do not plan-implement, test, or open a PR in the same turn.
+5. Fill every required section: objective, actors, features, current behavior, new behavior, testable acceptance criteria, out of scope, boundaries, assumptions, open questions.
+6. List the features the coding agent must deliver. Each feature is a user-visible or operator-visible capability, not a file layout or framework choice.
+7. Reframe vague asks into checkable success criteria. "Make it faster" needs a measurable target.
+8. Leave `Status: draft`. Summarize the features, spec, and open questions.
+9. **Stop.** Do not write `PLAN.md` or `TODO.md`. Do not implement, test, or open a PR in the same turn.
 
 If one request bundles several independently testable capabilities, propose a short capability map first and wait for the human to accept the split. Then run BA per slug.
 
@@ -34,7 +34,7 @@ If one request bundles several independently testable capabilities, propose a sh
 
 - State a one-sentence hypothesis and a confidence number before the first question.
 - Ask one question, then wait.
-- Restate outcome, user, success, constraint, and out of scope.
+- Restate outcome, user, features, success, constraint, and out of scope.
 - Treat "whatever you think" as not approved.
 
 ## Approval
@@ -50,8 +50,6 @@ Never write `Status: approved` on your own.
 ## Output
 
 - `.workflow/work/<slug>/BUSINESS.md`
-- `.workflow/work/<slug>/PLAN.md`
-- `.workflow/work/<slug>/TODO.md`
 
 ## Common Rationalizations
 
@@ -59,21 +57,22 @@ Never write `Status: approved` on your own.
 |---|---|
 | "This is small, skip the spec" | Small work still needs checkable acceptance criteria. |
 | "I'll write the spec after the code" | That is documentation, not BA. |
-| "The user was clear" | Current behavior, new behavior, and out of scope still need to be written down. |
-| "I'll start planning implementation in code" | PLAN.md is a document. Product files stay untouched. |
+| "The user was clear" | Features, current behavior, new behavior, and out of scope still need to be written down. |
+| "I'll include the technical plan so Code is faster" | Planning belongs to the coding agent after approval. |
+| "SOLID and folder structure are requirements" | Those are coding rules. BA records business features and constraints the business actually named. |
 
 ## Red Flags
 
 - Editing product files during BA
+- Writing `PLAN.md` or `TODO.md` during BA
+- Choosing architecture, libraries, or module layout as if they were business features
 - Acceptance criteria such as "make it better"
 - Self-approving the spec
 - Writing the spec and then coding in the same turn
-- Tasks with no verify step
 
 ## Verification
 
-- [ ] `BUSINESS.md` contains every template section
-- [ ] Each acceptance criterion is checkable
-- [ ] `PLAN.md` and `TODO.md` match the spec
+- [ ] `BUSINESS.md` contains every template section, including features
+- [ ] Each feature maps to checkable acceptance criteria
 - [ ] Status stays `draft` until the user approves
-- [ ] This phase produced no product-code diff
+- [ ] This phase produced no `PLAN.md`, `TODO.md`, or product-code diff

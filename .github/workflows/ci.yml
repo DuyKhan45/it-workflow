@@ -25,6 +25,8 @@ jobs:
           test -f "$tmp/.workflow/project.json"
           test -f "$tmp/AGENTS.md"
           test -f "$tmp/.cursor/rules/workflow-gates.mdc"
+          test -f "$tmp/.cursor/rules/coding-standards.mdc"
+          test -f "$tmp/.workflow/coding-standards.md"
           test -f "$tmp/.agents/skills/using-it-workflow/SKILL.md"
           test -f "$tmp/.agents/skills/code-design-api-contract/SKILL.md"
           test -f "$tmp/.agents/skills/code-implement-ui/SKILL.md"

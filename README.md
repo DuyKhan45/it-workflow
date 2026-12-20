@@ -2,7 +2,7 @@
 
 Gated coding workflow for any project: **BA → approve → Code → Test → Ship**.
 
-Agents write requirements first, implement only an approved spec, review the change against that spec, then open a pull request. Job files live in `.workflow/work/<slug>/`.
+BA writes business features first. After approval, the coding agent writes the technical plan and implements it under the coding standards. Test reviews the change against the spec and those standards, then Ship opens a pull request. Job files live in `.workflow/work/<slug>/`.
 
 ## Install into a project
 
@@ -32,8 +32,8 @@ Playwright is an optional package. Core Test does not depend on it.
 
 | Phase | Skill | Output |
 |---|---|---|
-| BA | `ba-requirements-analysis` | `BUSINESS.md`, `PLAN.md`, `TODO.md` with `Status: draft` |
-| Code | `code-incremental-implementation` | Product change plus verify evidence in `TODO.md` |
+| BA | `ba-requirements-analysis` | `BUSINESS.md` with features and `Status: draft` |
+| Code | `code-incremental-implementation` | `PLAN.md`, `TODO.md`, product change, verify evidence |
 | Test | `test-review-against-spec` | `REVIEW.md` with Pass or Fail |
 | Ship | `ship-create-pr` | Pull request after review Pass |
 
@@ -54,7 +54,7 @@ skills/                 core skills, source of truth
 stacks/                 optional stack skills
 packages/playwright/    optional browser-evidence package
 templates/              AGENTS.md, project.json, work artifacts
-rules/                  always-on workflow gates
+rules/                  always-on workflow gates and coding standards
 adapters/               generated tool files, do not edit
 scripts/                install, build adapters, validate
 ```
@@ -68,6 +68,8 @@ AGENTS.md
 .agents/skills/
 .cursor/skills/
 .cursor/rules/workflow-gates.mdc
+.cursor/rules/coding-standards.mdc
+.workflow/coding-standards.md
 ```
 
 ## Practices
@@ -82,6 +84,7 @@ This pack uses and adapts the following sources. Keep the source named when reus
 
 - Four-phase gate `BA → approve → Code → Test → Ship`, artifact files, and approval rules: experimental workflow on [DuyKhan45/toeic_hatran](https://github.com/DuyKhan45/toeic_hatran) (`laravel-reactjs`)
 - Skill anatomy, phase practices, and engineering workflows: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+- SOLID design principles named in the coding standards: Robert C. Martin, *Design Principles and Design Patterns*
 - Skill format: [Agent Skills specification](https://agentskills.io/specification)
 - Portable plugin manifest: [Agent Plugins specification](https://agent-plugins.org/specification)
 

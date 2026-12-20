@@ -13,6 +13,10 @@ Approved-at:
 
 - [Actor]: [what they do]
 
+## Features
+
+- [Feature name]: [what the actor can accomplish]
+
 ## Current behavior
 
 [What the system does today. Link files or routes when known.]

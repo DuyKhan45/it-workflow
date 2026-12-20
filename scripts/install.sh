@@ -181,15 +181,18 @@ with open(path, "w", encoding="utf-8") as fh:
 PY
 fi
 
-if [[ ! -f "$TARGET/AGENTS.md" ]]; then
+if [[ ! -f "$TARGET/AGENTS.md" ]] || grep -q "This project uses the IT Workflow pack." "$TARGET/AGENTS.md"; then
   cp "$ROOT/templates/AGENTS.md" "$TARGET/AGENTS.md"
 else
   echo "Kept existing AGENTS.md"
 fi
 
 cp "$ROOT/adapters/cursor/rules/workflow-gates.mdc" "$TARGET/.cursor/rules/workflow-gates.mdc"
+cp "$ROOT/adapters/cursor/rules/coding-standards.mdc" "$TARGET/.cursor/rules/coding-standards.mdc"
+mkdir -p "$TARGET/.workflow"
+cp "$ROOT/rules/coding-standards.md" "$TARGET/.workflow/coding-standards.md"
 
-if [[ ! -f "$TARGET/.github/copilot-instructions.md" ]]; then
+if [[ ! -f "$TARGET/.github/copilot-instructions.md" ]] || grep -q "Follow the repository \`AGENTS.md\`" "$TARGET/.github/copilot-instructions.md"; then
   cp "$ROOT/adapters/copilot/copilot-instructions.md" "$TARGET/.github/copilot-instructions.md"
 else
   echo "Kept existing .github/copilot-instructions.md"

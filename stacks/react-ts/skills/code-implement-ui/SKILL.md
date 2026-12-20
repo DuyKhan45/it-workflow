@@ -19,7 +19,7 @@ Do not use this skill to add Playwright or to review the change.
 ## Process
 
 1. Confirm Code is allowed: approved `BUSINESS.md` and a user request to implement.
-2. Follow existing component, routing, and state patterns in the repo.
+2. Follow existing component, routing, and state patterns in the repo, and the coding standards.
 3. Implement the smallest UI slice that satisfies the current task.
 4. Cover loading, empty, error, and success states when the flow can reach them.
 5. Keep interactive elements keyboard reachable. Use the project's design tokens rather than a generic palette.

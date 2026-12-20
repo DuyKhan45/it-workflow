@@ -5,9 +5,9 @@ IT Workflow keeps a four-phase gate. Practices below are adapted from senior eng
 | Phase | Core skill | Practices folded in |
 |---|---|---|
 | Router | `using-it-workflow` | Discover the phase, surface assumptions, stop on confusion, keep scope tight |
-| BA | `ba-requirements-analysis` | Interview blocking questions, spec before code, task breakdown, human approval |
-| Code | `code-incremental-implementation` | Thin slices, failing test first, repo-native commands, no silent scope growth |
-| Test | `test-review-against-spec` | Trace each acceptance criterion to evidence, five-axis review, unverified is not Pass |
+| BA | `ba-requirements-analysis` | Interview blocking questions, feature list, spec before code, human approval |
+| Code | `code-incremental-implementation` | Technical plan, thin slices, coding standards, failing test first, repo-native commands, no silent scope growth |
+| Test | `test-review-against-spec` | Trace each acceptance criterion to evidence, five-axis review, coding-standards check, unverified is not Pass |
 | Ship | `ship-create-pr` | PR from the approved spec and Pass review; no production deploy in this phase |
 
 Optional:

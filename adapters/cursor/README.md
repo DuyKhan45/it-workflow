@@ -2,5 +2,5 @@
 
 Cursor adapter.
 
-- Install `rules/workflow-gates.mdc` to `.cursor/rules/`.
+- Install `rules/workflow-gates.mdc` and `rules/coding-standards.mdc` to `.cursor/rules/`.
 - Install core skills to `.cursor/skills/` and `.agents/skills/`.

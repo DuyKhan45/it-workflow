@@ -29,23 +29,38 @@ def reset_dir(path: Path) -> None:
     path.mkdir(parents=True, exist_ok=True)
 
 
+def mdc_rule(description: str, body: str) -> str:
+    return (
+        "---\n"
+        f"description: {description}\n"
+        "alwaysApply: true\n"
+        "---\n\n"
+        f"{body.strip()}\n"
+    )
+
+
 def build_cursor() -> None:
     dest = ADAPTERS / "cursor"
     reset_dir(dest)
-    gates = read(ROOT / "rules" / "workflow-gates.md").strip()
-    mdc = (
-        "---\n"
-        "description: Gate BA to Code to Test to Ship. Do not skip a phase.\n"
-        "alwaysApply: true\n"
-        "---\n\n"
-        f"{gates}\n"
+    write(
+        dest / "rules" / "workflow-gates.mdc",
+        mdc_rule(
+            "Gate BA to Code to Test to Ship. Do not skip a phase.",
+            read(ROOT / "rules" / "workflow-gates.md"),
+        ),
     )
-    write(dest / "rules" / "workflow-gates.mdc", mdc)
+    write(
+        dest / "rules" / "coding-standards.mdc",
+        mdc_rule(
+            "Require planned, readable, standards-compliant code. Do not ship ad-hoc changes.",
+            read(ROOT / "rules" / "coding-standards.md"),
+        ),
+    )
     write(
         dest / "README.md",
         GENERATED_BANNER
         + "Cursor adapter.\n\n"
-        + "- Install `rules/workflow-gates.mdc` to `.cursor/rules/`.\n"
+        + "- Install `rules/workflow-gates.mdc` and `rules/coding-standards.mdc` to `.cursor/rules/`.\n"
         + "- Install core skills to `.cursor/skills/` and `.agents/skills/`.\n",
     )
 

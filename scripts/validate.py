@@ -33,9 +33,11 @@ REQUIRED_FILES = [
     ROOT / "templates" / "work" / "SHIP.md",
     ROOT / "schemas" / "project.schema.json",
     ROOT / "rules" / "workflow-gates.md",
+    ROOT / "rules" / "coding-standards.md",
     ROOT / "mcp" / "servers.json",
     ROOT / "mcp.json",
     ROOT / "adapters" / "cursor" / "rules" / "workflow-gates.mdc",
+    ROOT / "adapters" / "cursor" / "rules" / "coding-standards.mdc",
     ROOT / "adapters" / "copilot" / "copilot-instructions.md",
     ROOT / "adapters" / "codex" / "AGENTS.md",
 ]

@@ -18,10 +18,10 @@ Do not use this skill to implement or to open a PR.
 
 ## Process
 
-1. Read `BUSINESS.md`, `TODO.md`, `.workflow/project.json`, and the diff or changed files.
+1. Read `BUSINESS.md`, `PLAN.md`, `TODO.md`, coding standards, `.workflow/project.json`, and the diff or changed files.
 2. For each acceptance criterion, find evidence. Mark Pass, Fail, or Missing.
 3. Record Extra work that is outside the spec.
-4. Review this change on five axes: correctness, readability, architecture, security, and performance.
+4. Review this change on five axes: correctness, readability, architecture, security, and performance. Fail Required when the change breaks coding standards: mixed responsibilities, business rules in controllers or UI, duplicated rules, unreadable structure, or skipped verification.
 5. Run the repo's test commands from `project.json` when they exist. If UI or a user flow changed, check it in the browser when the environment can run.
 6. If `test-collect-browser-evidence` is installed and the spec has a browser flow, use it as one evidence source. Playwright is optional. Missing Playwright does not by itself fail a non-UI change.
 7. Write `.workflow/work/<slug>/REVIEW.md` from the template.
@@ -35,7 +35,7 @@ Do not edit product code during Test unless the user asked you to review and fix
 ## Severity
 
 - **Critical**: wrong acceptance criterion, data loss, auth leak, broken main flow
-- **Required**: must fix before Ship
+- **Required**: must fix before Ship, including a coding-standards break that makes the change unsafe to extend or review
 - **Optional**: does not block the PR
 
 ## Evidence rules
@@ -58,6 +58,7 @@ Do not edit product code during Test unless the user asked you to review and fix
 
 - Reviewing without opening `BUSINESS.md`
 - Pass while an acceptance criterion has no evidence
+- Pass while coding standards are broken
 - Editing code and then marking Pass
 - Treating out-of-scope wishes as requirements
 
