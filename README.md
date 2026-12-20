@@ -8,7 +8,7 @@ BA writes business features first. After approval, the coding agent writes the t
 
 ```bash
 git clone https://github.com/DuyKhan45/it-workflow.git
-./it-workflow/scripts/install.sh /path/to/project --stacks react-ts
+./it-workflow/scripts/install.sh /path/to/project --stacks nestjs,nextjs
 ```
 
 SSH clone:
@@ -20,7 +20,7 @@ git clone git@github.com:DuyKhan45/it-workflow.git
 Optional flags:
 
 ```bash
---stacks java-spring,react-ts
+--stacks java-spring,react-ts,nestjs,nextjs
 --packages playwright
 ```
 
@@ -85,6 +85,8 @@ This pack uses and adapts the following sources. Keep the source named when reus
 - Four-phase gate `BA → approve → Code → Test → Ship`, artifact files, and approval rules: experimental workflow on [DuyKhan45/toeic_hatran](https://github.com/DuyKhan45/toeic_hatran) (`laravel-reactjs`)
 - Skill anatomy, phase practices, and engineering workflows: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
 - SOLID design principles named in the coding standards: Robert C. Martin, *Design Principles and Design Patterns*
+- NestJS stack skills adapted from [nestjs/agent-skills](https://github.com/nestjs/agent-skills)
+- Next.js stack skills adapted from [vercel-labs/next-skills](https://github.com/vercel-labs/next-skills) and the current [Next.js skills](https://github.com/vercel/next.js/tree/canary/skills)
 - Skill format: [Agent Skills specification](https://agentskills.io/specification)
 - Portable plugin manifest: [Agent Plugins specification](https://agent-plugins.org/specification)
 

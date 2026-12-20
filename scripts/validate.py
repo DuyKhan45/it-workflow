@@ -17,6 +17,8 @@ SKILL_ROOTS = [
     ROOT / "skills",
     ROOT / "stacks" / "java-spring" / "skills",
     ROOT / "stacks" / "react-ts" / "skills",
+    ROOT / "stacks" / "nestjs" / "skills",
+    ROOT / "stacks" / "nextjs" / "skills",
     ROOT / "packages" / "playwright" / "skills",
 ]
 

@@ -16,4 +16,6 @@ Optional:
 |---|---|
 | Java/Spring stack installed and an API contract is in scope | `code-design-api-contract` |
 | React/TypeScript stack installed and UI is in scope | `code-implement-ui` |
+| NestJS stack installed and backend structure, HTTP, data, auth, tests, or runtime is in scope | `code-structure-feature-modules`, `code-implement-http-api`, `code-persist-relational-data`, `code-enforce-access`, `code-test-feature-modules`, `code-harden-runtime` |
+| Next.js stack installed and App Router UI or data loading is in scope | `code-structure-app-features`, `code-fetch-and-mutate-data` |
 | Playwright package installed and a browser flow needs evidence | `test-collect-browser-evidence` |

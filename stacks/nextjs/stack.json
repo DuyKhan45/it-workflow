@@ -1,0 +1,16 @@
+{
+  "id": "nextjs",
+  "name": "Next.js",
+  "skills": [
+    "code-structure-app-features",
+    "code-fetch-and-mutate-data"
+  ],
+  "detect": ["next.config.js", "next.config.ts", "next.config.mjs", "apps/web/next.config.ts"],
+  "commands": {
+    "install": "npm install",
+    "test": "npm test",
+    "build": "npm run build",
+    "lint": "npm run lint"
+  },
+  "notes": "Read version-matched docs from node_modules/next/dist/docs/ when present. Prefer App Router feature folders. Keep using the repo's real commands when Docker or a monorepo wraps npm."
+}

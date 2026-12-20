@@ -56,6 +56,8 @@ Stack skills and optional packages load only when installed:
 
 - `code-design-api-contract` for Java/Spring API work
 - `code-implement-ui` for React/TypeScript UI work
+- NestJS stack: `code-structure-feature-modules`, `code-implement-http-api`, `code-persist-relational-data`, `code-enforce-access`, `code-test-feature-modules`, `code-harden-runtime`
+- Next.js stack: `code-structure-app-features`, `code-fetch-and-mutate-data`
 - `test-collect-browser-evidence` when the Playwright package is installed and the change has a user-facing browser flow
 
 ## Artifacts

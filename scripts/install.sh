@@ -11,7 +11,7 @@ usage() {
 Install IT Workflow into a project.
 
 Usage:
-  scripts/install.sh <project-dir> [--stacks java-spring,react-ts] [--packages playwright]
+  scripts/install.sh <project-dir> [--stacks java-spring,react-ts,nestjs,nextjs] [--packages playwright]
 EOF
 }
 

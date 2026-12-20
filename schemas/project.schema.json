@@ -10,7 +10,7 @@
     "purpose": { "type": "string" },
     "stacks": {
       "type": "array",
-      "items": { "type": "string", "enum": ["java-spring", "react-ts"] }
+      "items": { "type": "string", "enum": ["java-spring", "react-ts", "nestjs", "nextjs"] }
     },
     "packages": {
       "type": "array",

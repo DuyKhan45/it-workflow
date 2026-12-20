@@ -1,0 +1,20 @@
+{
+  "id": "nestjs",
+  "name": "NestJS",
+  "skills": [
+    "code-structure-feature-modules",
+    "code-implement-http-api",
+    "code-persist-relational-data",
+    "code-enforce-access",
+    "code-test-feature-modules",
+    "code-harden-runtime"
+  ],
+  "detect": ["nest-cli.json", "apps/api/nest-cli.json"],
+  "commands": {
+    "install": "npm install",
+    "test": "npm test",
+    "build": "npm run build",
+    "lint": "npm run lint"
+  },
+  "notes": "Follow the installed NestJS version and https://docs.nestjs.com/llms.txt. Prefer feature modules over layer folders. Keep using the repo's real commands when Docker or a monorepo wraps npm."
+}

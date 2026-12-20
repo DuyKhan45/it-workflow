@@ -21,7 +21,7 @@ jobs:
       - name: Install into a temp project
         run: |
           tmp="$(mktemp -d)"
-          bash scripts/install.sh "$tmp" --stacks java-spring,react-ts --packages playwright
+          bash scripts/install.sh "$tmp" --stacks java-spring,react-ts,nestjs,nextjs --packages playwright
           test -f "$tmp/.workflow/project.json"
           test -f "$tmp/AGENTS.md"
           test -f "$tmp/.cursor/rules/workflow-gates.mdc"
@@ -30,4 +30,6 @@ jobs:
           test -f "$tmp/.agents/skills/using-it-workflow/SKILL.md"
           test -f "$tmp/.agents/skills/code-design-api-contract/SKILL.md"
           test -f "$tmp/.agents/skills/code-implement-ui/SKILL.md"
+          test -f "$tmp/.agents/skills/code-structure-feature-modules/SKILL.md"
+          test -f "$tmp/.agents/skills/code-structure-app-features/SKILL.md"
           test -f "$tmp/.agents/skills/test-collect-browser-evidence/SKILL.md"

@@ -22,6 +22,21 @@ IT Workflow is a gated pack. The items below were used as sources. Adapted text 
 - Used for: single responsibility, open/closed, Liskov substitution, interface segregation, and dependency inversion in `rules/coding-standards.md`
 - Not copied as a book summary. The pack states short, checkable coding rules for agents.
 
+## NestJS stack
+
+- Source: [https://github.com/nestjs/agent-skills](https://github.com/nestjs/agent-skills)
+- License: MIT, Copyright (c) 2026-present Kamil Mysliwiec
+- Used for: feature-module layout, HTTP validation, persistence safety, auth pitfalls, testing, and runtime hardening in `stacks/nestjs/`
+- Not copied as the official `nestjs-*` skill names. This pack renames skills by the work they do and keeps them inside the Code gate.
+
+## Next.js stack
+
+- Source requested: [https://github.com/vercel-labs/next-skills](https://github.com/vercel-labs/next-skills)
+- Current home: [https://github.com/vercel/next.js/tree/canary/skills](https://github.com/vercel/next.js/tree/canary/skills)
+- Also used: [https://nextjs.org/docs/app/guides/ai-agents](https://nextjs.org/docs/app/guides/ai-agents)
+- Used for: App Router file conventions, RSC boundaries, feature/common UI split, and data-loading choices in `stacks/nextjs/`
+- Not copied as the official `next-*` skill catalog. Optimizer and cache-adoption workflows stay upstream. This pack keeps Code-phase structure and data skills.
+
 ## Formats
 
 - Agent Skills `SKILL.md` format: [https://agentskills.io/specification](https://agentskills.io/specification)
