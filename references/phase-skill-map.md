@@ -1,6 +1,6 @@
 # Phase skill map
 
-IT Workflow keeps a four-phase gate. Practices below are adapted from senior engineering workflows, including [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills). They support a phase. They do not replace its gate.
+IT Workflow keeps a four-phase gate. Practices below are adapted from senior engineering workflows, including [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills). The four-phase gate itself comes from the experimental Toeic workflow. Full source list: [sources.md](sources.md). They support a phase. They do not replace its gate.
 
 | Phase | Core skill | Practices folded in |
 |---|---|---|

@@ -3,3 +3,15 @@ __pycache__/
 *.pyc
 .venv/
 tmp-install/
+
+# Accidental consumer-project or install leftovers. Do not commit these.
+.workflow/
+.agents/
+.cursor/skills/
+.cursor/rules/workflow-gates.mdc
+.github/copilot-instructions.md
+.env
+.env.*
+node_modules/
+vendor/
+

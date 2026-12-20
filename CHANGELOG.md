@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Document pack sources and add pack-repo rules against pushing accidental project files.
+
 ## 0.1.0 - 2026-12-20
 
 - Initial pack with gated BA, Code, Test, and Ship phases.

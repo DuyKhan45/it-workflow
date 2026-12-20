@@ -7,8 +7,14 @@ Agents write requirements first, implement only an approved spec, review the cha
 ## Install into a project
 
 ```bash
-git clone <this-repo-url> it-workflow
+git clone https://github.com/DuyKhan45/it-workflow.git
 ./it-workflow/scripts/install.sh /path/to/project --stacks react-ts
+```
+
+SSH clone:
+
+```bash
+git clone git@github.com:DuyKhan45/it-workflow.git
 ```
 
 Optional flags:
@@ -70,6 +76,17 @@ Phase skills fold in senior engineering practices: interview blocking questions,
 
 The four-phase gate comes first. Supporting practices never replace approval, review, or Ship conditions.
 
+## Sources
+
+This pack uses and adapts the following sources. Keep the source named when reusing an idea from them.
+
+- Four-phase gate `BA → approve → Code → Test → Ship`, artifact files, and approval rules: experimental workflow on [DuyKhan45/toeic_hatran](https://github.com/DuyKhan45/toeic_hatran) (`laravel-reactjs`)
+- Skill anatomy, phase practices, and engineering workflows: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+- Skill format: [Agent Skills specification](https://agentskills.io/specification)
+- Portable plugin manifest: [Agent Plugins specification](https://agent-plugins.org/specification)
+
+Details: [references/sources.md](references/sources.md)
+
 ## Develop this pack
 
 ```bash
@@ -78,6 +95,8 @@ python3 scripts/validate.py
 ```
 
 CI rebuilds adapters, validates the pack, and installs into a temporary project.
+
+This repository is the workflow pack only. Do not commit or push consumer project files, install leftovers, secrets, or `.workflow/` artifacts created while testing. Pack-only rules live in [rules/pack-repo.md](rules/pack-repo.md).
 
 ## License
 
